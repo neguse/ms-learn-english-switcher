@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "MS Learn English Switcher",
+  "version": "1.0",
+  "description": "Microsoft Learnの日本語ページに英語版へのリンクを表示",
+  "permissions": ["storage"],
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://learn.microsoft.com/ja-jp/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
